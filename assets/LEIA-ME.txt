@@ -1,0 +1,9 @@
+Coloque aqui a imagem OFICIAL do perfil (a arte redonda amarela com os palitinhos)
+com o nome exato:
+
+    avatar.png
+
+O index.html já aponta para "assets/avatar.png". Pode ser .png ou .jpg — se usar
+.jpg, troque a referência no index.html (linha do <img src="assets/avatar.png">).
+
+Tamanho recomendado: quadrada, pelo menos 240x240 px (a página recorta em círculo).
