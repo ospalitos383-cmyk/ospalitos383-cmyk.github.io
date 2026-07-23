@@ -28,6 +28,7 @@ Editáveis direto no `index.html` (cada bloco `<a class="link">`):
 - TikTok — https://www.tiktok.com/@palito_verso
 - Facebook — https://www.facebook.com/profile.php?id=61591978767405
 - YouTube — https://www.youtube.com/@palito_ve3rso
+- Kwai — https://k.kwai.com/u/@palito_verso/0CAsAsmk
 - E-mail — ospalitos383@gmail.com
 
 > Ajuste os @ e URLs caso algum perfil tenha nome diferente.
